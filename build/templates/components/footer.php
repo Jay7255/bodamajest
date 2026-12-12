@@ -41,6 +41,9 @@ $social = array_filter((array) site('social', []));
           <li><a href="mailto:<?= e(site('email')) ?>"><?= icon('mail') ?> <?= e(site('email')) ?></a></li>
         <?php endif; ?>
         <li><span><?= icon('pin') ?> <?= e(site('address') ? site('address') . ', ' : '') ?><?= e(site('city')) ?>, <?= e(site('country')) ?></span></li>
+        <?php if (site('hours')): ?>
+          <li><span><?= icon('clock') ?> <?= e(site('hours')) ?></span></li>
+        <?php endif; ?>
       </ul>
     </div>
   </div>

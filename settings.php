@@ -39,7 +39,7 @@ return [
         'linkedin'  => '',
     ],
 
-    'hours' => '', // e.g. 'Mon-Sat, 08:00-17:00' (hidden while empty)
+    'hours' => 'Mon-Sat, 08:00-17:00', // shown on the contact page (leave '' to hide)
 
     // About text - each item is one paragraph
     'bio' => [
