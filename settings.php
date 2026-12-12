@@ -67,7 +67,7 @@ return [
 
     // Days the business never takes bookings: 0 = Sunday, 1 = Monday ... 6 = Saturday
     // e.g. [0] blocks every Sunday. Leave [] to allow every day.
-    'closed_weekdays' => [],
+    'closed_weekdays' => [0], // closed on Sundays
 
     // How far ahead people can book (days)
     'booking_max_days' => 180,
